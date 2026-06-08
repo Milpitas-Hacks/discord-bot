@@ -1,0 +1,8 @@
+.env
+sent_messages.json
+node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log
+npm-debug.log*
